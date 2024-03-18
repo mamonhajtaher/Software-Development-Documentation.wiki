@@ -1,11 +1,12 @@
 # Table of contents:
-1. [Introduction](#)
-2. [How to upload your assignment](#)
+1. [Introduction](What-is-ASU-Edugate?)
+2. [How to upload your assignment](How-to-reset-a-password.)
+3. [Prerequisites](Prerequisites)
 
 
 
 
- What is ASU Edugate?
+# What is ASU Edugate?
 ASU Edugate is the official website for ASU. Where students can access it to submit assignments and check their courses, and admins to upload assignments.
 
 
@@ -31,3 +32,7 @@ ASU Edugate is the official website for ASU. Where students can access it to sub
 
 7. Lastly press "save changes" and you're done.
 ![Screenshot 2024-03-18 131338](https://github.com/mamonhajtaher/Software-Development-Documentation/assets/163287073/606c89db-14de-442b-8a90-dcde477864f4)
+
+# Prerequisites:
+1. In able to sign in, you should have an active account.
+2. In able to upload an assignment, you should not upload after the due date. 
